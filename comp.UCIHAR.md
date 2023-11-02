@@ -1,10 +1,12 @@
 # Update: 2023_11_02
+- confirmed: source code or trained model is available.
+
 | confirmed | study | year | note | acc | mf1 | wf1 | note|
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| x | Y. Enokibori | 2023 | rTsfNet | 97.76 | 0.9779 | 0.9776 | -|
+| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet | 97.76 | 0.9779 | 0.9776 | -|
 |  | A. Ignatov [11] | 2018 | CNN + stat. f. + data-centering | 97.63 | - | - | use test set info.|
 |  | W. Jiang et al.[12] | 2015 | 2D FFT + CNN + SVM | 97.59 | - | - | ensemble|
-| x | Y. Enokibori | 2023 | rTsfNet, no mh-3D-rotation | 96.71 | 0.9675 | 0.9670 | -|
+| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet, no mh-3D-rotation | 96.71 | 0.9675 | 0.9670 | -|
 |  | L. Lu et al. [18] | 2022 | CNN + GRU | 96.67 | - | - | -|
 |  | D. Anguita et al.[2] | 2013 | SVM + 561 hc. features | 96.37 | 0.9638 | 0.9636 | reference|
 |  | A. Ignatov [11] | 2018 | CNN + stat. feature | 96.06 | - | - | -|
@@ -30,8 +32,6 @@
 |  | S. Seto et al.[27] | 2015 | DTW | 89.00 | - | - | -|
 |  | D. Anguita et al.[1] | 2012 | Handcrafted features + SVM | 89.00 | - | - | -|
 |  | Y.J. KIM et al.[14] | 2015 | HMM | 83.51 | - | - | -|
-
-- confirmed: source code or trained model is available.
 
 # REFERENCES
 - [1] Davide Anguita, Alessandro Ghio, Luca Oneto, Xavier Parra, and Jorge L. Reyes-Ortiz. 2012. Human Activity Recognition on Smartphones Using a Multiclass Hardware-Friendly Support Vector Machine. In Ambient Assisted Living and Home Care, José Bravo, Ramón Hervás, and Marcela Rodríguez (Eds.). Springer Berlin Heidelberg, Berlin, Heidelberg, 216–223.
