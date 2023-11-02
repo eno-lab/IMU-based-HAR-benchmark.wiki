@@ -5,3 +5,15 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [OPPORTUNITY](comp.OPPORTUNITY)
 - [Daphnet](comp.Daphnet)
 - [PAMAP2](comp.PAMAP2)
+
+# Benchmark settings
+
+| |UCI HAR|PAMAP2|OPPORTUNITY|Daphnet|WISDM|
+|:----|----:|----:|----:|----:|----:|
+|sampling rate| 50 Hz | 100 Hz | 30 Hz | 64 Hz | 20 Hz
+|segment length | 128 | 256 | 32 (iSPL: 90) | 192 | 64 |
+|overlap | 50% | 50% | 50% | 50% | 50% |
+|training set| the others | the others | the others | the others | the others |
+|validation set |7, 22 | 5 | S1-ADL1, S3-ADL3,Drill, S4-ADL4 | S02R02, S03R03, S05R01|27-30|
+|test set |2,4,9,10,12,13,18,20,24 | 6 | S2-ADL2,Drill, S3-ADL1, S4-ADL5 | S02R01, S04R01, S05R02| 31-36 |
+|split rule | subject-based | subject-based | trial-based | trial-based| subject-based|
