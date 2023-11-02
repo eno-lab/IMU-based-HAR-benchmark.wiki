@@ -5,6 +5,7 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [OPPORTUNITY](comp.OPPORTUNITY)
 - [Daphnet](comp.Daphnet)
 - [PAMAP2](comp.PAMAP2)
+- [WISDM](comp.WISDM)
 
 # Benchmark settings
 
