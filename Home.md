@@ -1,7 +1,7 @@
 Welcome to the IMU-based-HAR Benchmark wiki!
 
 # Registered Performances
-- [UCI HAR](performance/UCIHAR)
-- [OPPORTUNITY](performance/OPPORTUNITY)
-- [Daphnet](performance/Daphnet)
-- [PAMAP2](performance/PAMAP2)
+- [UCI HAR](comp.UCIHAR)
+- [OPPORTUNITY](comp.OPPORTUNITY)
+- [Daphnet](comp.Daphnet)
+- [PAMAP2](comp.PAMAP2)
