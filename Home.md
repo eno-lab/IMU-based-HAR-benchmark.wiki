@@ -6,6 +6,7 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [Daphnet](comp.Daphnet)
 - [PAMAP2](comp.PAMAP2)
 - [WISDM](comp.WISDM)
+- [RealWorld](comp.RealWorld)
 
 # Benchmark settings
 
