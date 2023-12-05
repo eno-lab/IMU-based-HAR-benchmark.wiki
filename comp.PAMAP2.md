@@ -3,6 +3,6 @@
 
 | confirmed | study | year | note | acc | mf1 | wf1 | note|
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet | 95.05 | 0.9319 | 0.9510  | |
+| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet | 95.35 | 0.9353 | 0.9545  | |
 
  
