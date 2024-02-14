@@ -3,4 +3,4 @@
 
 | confirmed | study | year | note | acc | mf1 | wf1 | note|
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2024 | rTsfNet | 99.59 | 0.9965 | 0.9959  | |
+| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2024 | rTsfNet | 99.59 | 0.9965 | 0.9959 | ECGs are not used. |
