@@ -8,6 +8,7 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [WISDM](comp.WISDM)
 - [RealWorld](comp.RealWorld)
 - [mHealth](comp.mHealth)
+- [USC-HAD](comp.USC-HAD]
 
 # Benchmark settings
 
@@ -22,11 +23,11 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 |split rule | subject-based | subject-based | trial-based | trial-based| 
 
 | |WISDM|RealWorld|mHealth|MIG HAR|
-|:----|----:|----:|----:|----:|
-|sampling rate| 20 Hz | 50 Hz | 50 Hz | 100 Hz
-|segment length | 64 | 128 | 128 | 256 |
-|overlap | 50% | 50% | 50% | 50% |
-|training set| the others | the others | the others | the others |
-|validation set |27-30| 10, 11| 5 | 9 |
-|test set | 31-36 | 12, 13 | 6 | 10, 11 |
-|split rule | subject-based| subject-based | subject-based | subject-based |
+|:----|----:|----:|----:|----:|---:|
+|sampling rate| 20 Hz | 50 Hz | 50 Hz | 100 Hz | 100 Hz |
+|segment length | 64 | 128 | 128 | 256 | 256 |
+|overlap | 50% | 50% | 50% | 50% | 50% |
+|training set| the others | the others | the others | the others | the others |
+|validation set |27-30| 10, 11| 5 | 9 | 3, 4 |
+|test set | 31-36 | 12, 13 | 6 | 10, 11 | 1, 2|
+|split rule | subject-based| subject-based | subject-based | subject-based | subject-based |
