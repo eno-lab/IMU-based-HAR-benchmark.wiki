@@ -21,12 +21,12 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 |test set |2,4,9,10,12,13,18,20,24 | 6 | S2-ADL2,Drill, S3-ADL1, S4-ADL5 | S02R01, S04R01, S05R02|
 |split rule | subject-based | subject-based | trial-based | trial-based| 
 
-| |WISDM|RealWorld|mHealth|
-|:----|----:|----:|----:|
-|sampling rate| 20 Hz | 50 Hz | 50 Hz |
-|segment length | 64 | 128 | 128 |
-|overlap | 50% | 50% | 50% |
-|training set| the others | the others | the others |
-|validation set |27-30| 10, 11| 5 |
-|test set | 31-36 | 12, 13 | 6 |
-|split rule | subject-based| subject-based | subject-based |
+| |WISDM|RealWorld|mHealth|MIG HAR|
+|:----|----:|----:|----:|----:|
+|sampling rate| 20 Hz | 50 Hz | 50 Hz | 100 Hz
+|segment length | 64 | 128 | 128 | 256 |
+|overlap | 50% | 50% | 50% | 50% |
+|training set| the others | the others | the others | the others |
+|validation set |27-30| 10, 11| 5 | 9 |
+|test set | 31-36 | 12, 13 | 6 | 10, 11 |
+|split rule | subject-based| subject-based | subject-based | subject-based |
