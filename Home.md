@@ -7,7 +7,7 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [PAMAP2](comp.PAMAP2)
 - [WISDM](comp.WISDM)
 - [RealWorld](comp.RealWorld)
-- [mHealth](comp.RealWorld)
+- [mHealth](comp.mHealth)
 
 # Benchmark settings
 
