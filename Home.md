@@ -9,6 +9,7 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [RealWorld](comp.RealWorld)
 - [mHealth](comp.mHealth)
 - [USC-HAD](comp.USC-HAD)
+- [MotionSense](comp.MotionSense)
 
 # Benchmark settings
 
