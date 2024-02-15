@@ -5,7 +5,8 @@
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet | 97.76 | 0.9779 | 0.9776 | -|
 |  | A. Ignatov [11] | 2018 | CNN + stat. f. + data-centering | 97.63 | - | - | use test set info.|
-|  | W. Jiang et al.[12] | 2015 | 2D FFT + CNN + SVM | 97.59 | - | - | ensemble|
+|  | W. Jiang et al. [12] | 2015 | 2D FFT + CNN + SVM | 97.59 | - | - | ensemble|
+| x | S. Ek et al. [37] | 2023 | Transformer based | 0.9720? | - | 0.9720? | no detailed definition of F-Score 97.20. Is it meaning 0.9720 on wf1 or mf1? |
 | x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet, no mh-3D-rotation | 96.71 | 0.9675 | 0.9670 | -|
 |  | L. Lu et al. [18] | 2022 | CNN + GRU | 96.67 | - | - | -|
 |  | D. Anguita et al.[2] | 2013 | SVM + 561 hc. features | 96.37 | 0.9638 | 0.9636 | reference|
