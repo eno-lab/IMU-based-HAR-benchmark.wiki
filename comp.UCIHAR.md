@@ -58,3 +58,4 @@
 - [34] Kun Xia, Jianguang Huang, and Hanyu Wang. 2020. LSTM-CNN Architecture for Human Activity Recognition. IEEE Access 8 (2020), 56855–56866.  https://doi.org/10.1109/ACCESS.2020.2982225
 - [35] Cheng Xu, Duo Chai, Jie He, Xiaotong Zhang, and Shihong Duan. 2019. InnoHAR: A Deep Neural Network for Complex Human Activity Recognition.  IEEE Access 7 (2019), 9893–9902. https://doi.org/10.1109/ACCESS.2018.2890675
 - [36] Yu Zhao, Rennong Yang, Guillaume Chevalier, Ximeng Xu, and Zhenxing Zhang. 2018. Deep residual bidir-LSTM for human activity recognition using wearable sensors. Mathematical Problems in Engineering 2018 (2018), 1–13.
+- [37] Ek, S., Portet, F. & Lalanda, P. Transformer-based models to deal with heterogeneous environments in Human Activity Recognition. Pers Ubiquit Comput 27, 2267–2280 (2023). https://doi.org/10.1007/s00779-023-01776-3.
