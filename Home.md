@@ -31,3 +31,13 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 |validation set |27-30| 10, 11| 5 | 9 | 3, 4 |
 |test set | 31-36 | 12, 13 | 6 | 10, 11 | 1, 2|
 |split rule | subject-based| subject-based | subject-based | subject-based | subject-based |
+
+| |MotionSense|
+|:----|----:|
+|sampling rate| 50 Hz |
+|segment length | 128 |
+|overlap | 50% | 
+|training set| the others | 
+|validation set | 4-6 |
+|test set | 1-3 | 
+|split rule | subject-based |
