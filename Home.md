@@ -8,6 +8,7 @@ Welcome to the IMU-based-HAR Benchmark wiki!
 - [WISDM](comp.WISDM)
 - [RealWorld](comp.RealWorld)
 - [mHealth](comp.mHealth)
+- [MIG HAR](comp.MIGHAR)
 - [USC-HAD](comp.USC-HAD)
 - [MotionSense](comp.MotionSense)
 
