@@ -1,6 +1,6 @@
 Welcome to the IMU-based-HAR Benchmark wiki!!
 
-If you would like to register your benchmark results, please make [a new issue](https://github.com/eno-lab/IMU-based-HAR-benchmark/issues) with the "Benchmark result registration request" label.
+If you would like to register your benchmark results, please make [a new issue](https://github.com/eno-lab/IMU-based-HAR-benchmark/issues) with the "Benchmark result registration request" label with evidence, such as trained models and reports.
 
 # Registered Performances
 - [UCI HAR](comp.UCIHAR)
