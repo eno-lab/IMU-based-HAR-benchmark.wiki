@@ -12,4 +12,4 @@
 
 | confirmed | study | year | note | acc | mf1 | wf1 | note|
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet | 0.9208 | 0.9170 | 0.9203  | |
+| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2023 | rTsfNet | 0.9208 | 0.9170 | 0.9203  | not optimized. The same parameter for pamap2.|
