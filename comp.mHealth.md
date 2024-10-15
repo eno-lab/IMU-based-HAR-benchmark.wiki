@@ -14,4 +14,4 @@
 # "[f'm_health-combination_0_2_3-losocv_{i}' for i in range(1, 11)]"
 | confirmed | study | year | note | acc | mf1 | wf1 | note|
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2024 | rTsfNet | 0.9521 | 0.9527 | 0.9519 | not optimized. using rTsfNet parameters optimized for "m_health-combination_0_2_3"|
+| x | [Y. Enokibori](https://github.com/eno-lab/rTsfNet) | 2024 | rTsfNet | 0.9521 | 0.9527 | 0.9519 | not optimized. using parameters optimized for "m_health-combination_0_2_3"|
